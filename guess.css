@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #f44336;
+}
+
+body {
+  margin: 0;
+  background-color: #eee;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  padding: 20px;
+  text-align: center;
+  margin: 0 0 50px;
+  background-color: white;
+}
+
+.guess-game {
+  text-align: center;
+  width: 1000px;
+  margin: 20px auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.guess-game .game-area .inputs > div {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.guess-game .game-area .inputs > div span {
+  font-size: 30px;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+.guess-game .game-area .inputs .disabled-inputs {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.guess-game .game-area .inputs input {
+  margin: 0 5px;
+  width: 60px;
+  height: 60px;
+  font-size: 50px;
+  text-align: center;
+  border: none;
+  border-bottom: 3px solid #333;
+  caret-color: var(--primary-color);
+}
+
+.guess-game .game-area .inputs input:focus {
+  outline-color: #ccc;
+}
+
+.guess-game .game-area .inputs input.in-place {
+  background-color: #f89e13;
+  border: #f89e13;
+  color: white;
+}
+
+.guess-game .game-area .inputs input.not-place {
+  background-color: #18ba89;
+  border: #18ba89;
+  color: white;
+}
+
+.guess-game .game-area .inputs input.no {
+  background-color: #27303f;
+  border: #27303f;
+  color: white;
+}
+
+.guess-game .game-area .controls .check {
+  width: 350px;
+  padding: 10px 30px;
+  font-size: 25px;
+  border-radius: 6px;
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.guess-game .game-area .controls .check:disabled {
+  opacity: 0.5;
+  pointer-events: none;
+  cursor: not-allowed;
+}
+
+.guess-game .game-area .controls .hint {
+  font-size: 25px;
+  border-radius: 6px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  background-color: #18ba89;
+  padding: 10px;
+}
+.guess-game .game-area .controls .hint:disabled {
+  opacity: 0.5;
+  pointer-events: none;
+  cursor: no-drop;
+}
+.guess-game .key-colors .key-color {
+  display: flex;
+  align-items: center;
+  padding: 15px;
+  background-color: white;
+  margin-bottom: 10px;
+}
+
+.guess-game .key-colors .key-color .key {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.guess-game .key-colors .key-color .key.in-place {
+  background-color: #f89e13;
+}
+
+.guess-game .key-colors .key-color .key.not-place {
+  background-color: #18ba89;
+}
+
+.guess-game .key-colors .key-color .key.no {
+  background-color: #27303f;
+}
+
+.guess-game .key-colors .key-color .key-text {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.message {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.message span {
+  color: #f44336;
+  font-size: 30px;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  padding: 20px;
+  width: 100%;
+  text-align: center;
+  background-color: #333;
+  color: white;
+}
